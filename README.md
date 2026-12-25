@@ -1,0 +1,1 @@
+O presente site é de uso exclusivo para os docentes da Escola Dinora - Américo Brasiliense, cujo intuito é proporcionar ao docente  facilidade de ao verificar o aluno, ver sua imagem, afim de facilitar na composição de menções.
